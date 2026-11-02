@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # Portfólio do Kaique
 
 Site pessoal estático em HTML, CSS e JavaScript, sem dependências de build. A página tem seções de apresentação, sobre, experiência, projetos, habilidades e contato.
