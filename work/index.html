@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Work — Kaique Ronie</title>
+    <meta name="description" content="Everything Kaique Ronie has put online, from a real restaurant to concept stores with accounts and an admin." />
+    <meta name="theme-color" content="#1C1C1E" />
+    <meta property="og:title" content="Work — Kaique Ronie" />
+    <meta property="og:image" content="/og.jpg" />
+    <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet" />
+    <script type="module" src="/src/work.js"></script>
+  </head>
+  <body data-section="work" data-title-key="workpage.title">
+    <!--header-->
+    <main id="main" class="page-top">
+      <div class="wrap">
+        <h1 class="page-title" data-i18n="workpage.heading">Work</h1>
+        <p class="lede page-intro" data-i18n="workpage.intro"></p>
+        <div class="filters" role="group" aria-labelledby="filter-label">
+          <span id="filter-label" data-i18n="filter.label">Show</span>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+          <button class="filter" type="button" data-filter="store" aria-pressed="false" data-i18n="filter.store">Online stores</button>
+          <button class="filter" type="button" data-filter="landing" aria-pressed="false" data-i18n="filter.landing">Landing pages</button>
+          <button class="filter" type="button" data-filter="business" aria-pressed="false" data-i18n="filter.business">Client sites</button>
+        </div>
+        <ul class="work-grid" data-work-grid></ul>
+      </div>
+      <div class="section"></div>
+    </main>
+    <!--footer-->
+  </body>
+</html>

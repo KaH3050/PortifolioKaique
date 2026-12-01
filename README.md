@@ -1,24 +1,34 @@
-# Portfólio do Kaique
+# Portfólio do Kaique Ronie
 
-Site pessoal estático em HTML, CSS e JavaScript, sem dependências de build. A página tem seções de apresentação, sobre, experiência, projetos, habilidades e contato.
+Site pessoal com Vite, Three.js e GSAP. Inglês por padrão, português com um toque (o idioma do navegador decide na primeira visita).
 
-O site abre em inglês por padrão. Use o seletor EN / PT no cabeçalho para alternar entre inglês e português; a preferência fica salva no navegador.
+## Páginas
 
-## Abrir
+- `/`: topo 3D com os sites girando num anel, projetos em destaque, sobre, experiência, habilidades, faixa do Lab e contato
+- `/work/`: todos os projetos, com filtro
+- `/work/<projeto>/`: um estudo de caso por projeto (gerado por `scripts/pages.mjs`)
+- `/lab/`: experimentos com WebGL (shader, texto em pontos, vidro)
+- `404.html`
 
-Abra `index.html` no navegador. Para publicar, envie `index.html`, `styles.css`, `script.js` e a pasta `assets/` para um serviço de hospedagem de site estático.
+## Rodar
 
-## Conteúdo incluído
+```bash
+npm install
+npm run dev      # http://localhost:5180
+npm run build    # gera a pasta dist/
+npm run preview  # serve a dist/ em http://localhost:5181
+```
 
-- Apresentação voltada a vagas de desenvolvimento web e de software.
-- Experiência como desenvolvedor front-end freelancer e como desenvolvedor web júnior e analista de suporte técnico na KEAP STAFF, incluindo testes do site e do aplicativo, contribuição em layouts e funcionalidades voltadas aos clientes.
-- Formação em Análise e Desenvolvimento de Sistemas, certificação e idiomas.
-- Competências em desenvolvimento web, mobile, APIs, bancos de dados, testes e suporte técnico.
-- Projeto independente do site da Alta Vaca Grill, desenvolvido com apoio do Claude Code e publicado na Vercel com domínio gerenciado pela Cloudflare.
-- Experiência profissional na KEAP STAFF, apresentada separadamente do site institucional da empresa.
-- Capturas dos sites da Alta Vaca Grill e da KEAP STAFF na seção de projetos, com links para os sites.
-- Links pessoais do GitHub e LinkedIn.
-- Download do currículo em inglês ou português conforme o idioma selecionado no site.
-- Foto sentado no destaque inicial e foto em pé na seção de contato, ambas em `assets/`.
+## Onde mudar as coisas
 
-O layout funciona em celular e computador. As fontes usam Google Fonts quando há conexão; sem conexão, o navegador usa fontes locais de reserva.
+- Projetos (textos EN/PT, links, stack, cor): `src/data/projects.js`. Depois de mudar, `npm run dev` ou `npm run build` recria as páginas dos projetos.
+- Textos da interface: `src/i18n.js`
+- Estilos: `src/styles/main.css` (cores e fontes no topo do arquivo)
+- Topo 3D: `src/hero3d.js`
+- Capturas dos sites: `public/shots/` (`-desktop`, `-mobile`, `-tall` para a rolagem e `-thumb`)
+- Fotos: `public/img/`. As versões atuais são ampliações provisórias; veja `fotos-para-ia/PROMPT.md`.
+- Currículos: `public/resume/`
+
+## Publicar
+
+Publique a pasta `dist/` em qualquer hospedagem estática (Cloudflare Workers, Vercel, GitHub Pages).

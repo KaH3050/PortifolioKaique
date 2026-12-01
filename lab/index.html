@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab — Kaique Ronie</title>
+    <meta name="description" content="Experiments with WebGL, particles and motion by Kaique Ronie." />
+    <meta name="theme-color" content="#1C1C1E" />
+    <meta property="og:title" content="Lab — Kaique Ronie" />
+    <meta property="og:image" content="/og.jpg" />
+    <link rel="icon" href="/brand/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet" />
+    <script type="module" src="/src/lab.js"></script>
+  </head>
+  <body class="theme-dark" data-section="lab" data-title-key="labpage.title">
+    <!--header-->
+    <main id="main" class="page-top">
+      <div class="wrap">
+        <h1 class="page-title" data-i18n="labpage.heading">Lab</h1>
+        <p class="lede page-intro" data-i18n="labpage.intro"></p>
+        <p class="lab-note" data-reduced hidden data-i18n="lab.paused"></p>
+
+        <div class="experiments">
+          <section class="experiment" aria-labelledby="field-title">
+            <div class="lab-canvas"><canvas data-lab-field aria-hidden="true"></canvas></div>
+            <div>
+              <h2 id="field-title" data-i18n="lab.fieldTitle">Ember field</h2>
+              <p data-i18n="lab.fieldText"></p>
+            </div>
+          </section>
+
+          <section class="experiment" aria-labelledby="type-title">
+            <div class="lab-canvas" data-lab-type></div>
+            <div>
+              <h2 id="type-title" data-i18n="lab.typeTitle">Point type</h2>
+              <p data-i18n="lab.typeText"></p>
+              <div class="lab-controls">
+                <label><span data-i18n="lab.typeInput">Word to draw</span>
+                  <input type="text" value="Kaique" maxlength="12" autocomplete="off" spellcheck="false" data-type-input />
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <section class="experiment" aria-labelledby="glass-title">
+            <div class="lab-canvas" data-lab-glass></div>
+            <div>
+              <h2 id="glass-title" data-i18n="lab.glassTitle">Glass knot</h2>
+              <p data-i18n="lab.glassText"></p>
+              <div class="lab-controls">
+                <label><span data-i18n="lab.rough">Frost</span>
+                  <input type="range" min="0" max="0.6" step="0.01" value="0.08" data-glass-rough />
+                </label>
+                <div>
+                  <span class="visually-hidden" data-i18n="lab.tint">Tint</span>
+                  <div class="swatches" role="group" data-i18n-aria-label="lab.tint">
+                    <button class="swatch" type="button" style="background:#EFE9E1" data-tint="#EFE9E1" aria-pressed="true" aria-label="Clear"></button>
+                    <button class="swatch" type="button" style="background:#C9A45C" data-tint="#C9A45C" aria-pressed="false" aria-label="Gold"></button>
+                    <button class="swatch" type="button" style="background:#C8202A" data-tint="#C8202A" aria-pressed="false" aria-label="Red"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="section"></div>
+    </main>
+    <!--footer-->
+  </body>
+</html>
