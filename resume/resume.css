@@ -1,0 +1,40 @@
+/* Résumé layout: one column, real text, readable by applicant tracking systems. */
+@page { margin: 14mm 16mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: #1C1C1E; font: 10pt/1.42 "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; }
+a { color: inherit; text-decoration: none; }
+
+header { padding-bottom: 9pt; border-bottom: 2.2pt solid #6E0B10; }
+h1 { font: 800 23pt/1 "Bricolage Grotesque", "Segoe UI", sans-serif; font-variation-settings: "wdth" 80; letter-spacing: .2pt; }
+.role { margin-top: 4pt; font-size: 11.5pt; font-weight: 600; color: #6E0B10; }
+.contact { margin-top: 3pt; font-size: 9.2pt; color: #3A3A3D; }
+.contact span + span::before { content: "|"; margin: 0 6pt; color: #B8914A; }
+
+section { margin-top: 11pt; }
+h2 {
+  font: 700 10.5pt/1 "Bricolage Grotesque", "Segoe UI", sans-serif; letter-spacing: 1.2pt; text-transform: uppercase;
+  color: #6E0B10; padding-bottom: 3pt; border-bottom: .6pt solid #C9A45C; margin-bottom: 6pt;
+}
+.summary { text-align: left; }
+
+.skills { display: grid; grid-template-columns: 38mm 1fr; gap: 2.5pt 8pt; }
+.skills dt { font-weight: 700; }
+.skills dd { margin: 0; }
+
+.job { margin-top: 7pt; break-inside: avoid; }
+.job:first-of-type { margin-top: 0; }
+.job-head { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+h3 { font-size: 10.5pt; font-weight: 700; }
+.when { flex: none; font-size: 9.2pt; color: #3A3A3D; font-weight: 600; }
+.where { font-size: 9.4pt; color: #3A3A3D; margin-top: 1pt; }
+ul { margin-top: 3pt; padding-left: 13pt; }
+li { margin-top: 1.6pt; }
+li::marker { color: #6E0B10; }
+
+.projects li strong { font-weight: 700; }
+.link { color: #6E0B10; white-space: nowrap; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14pt; }
+.edu p + p { margin-top: 4pt; }
+.muted { color: #3A3A3D; }
