@@ -118,7 +118,7 @@ export const ui = {
 
     "labpage.title": "Lab — Kaique Ronie",
     "labpage.heading": "Lab",
-    "labpage.intro": "Experiments with WebGL and motion. Move your pointer, drag and type.",
+    "labpage.intro": "Experiments with WebGL and motion. Move your pointer or finger, drag and type.",
     "lab.fieldTitle": "Ember field",
     "lab.fieldText": "A fragment shader that layers simplex noise into slow currents of wine and gold. The pointer heats the field around it.",
     "lab.typeTitle": "Point type",
@@ -253,7 +253,7 @@ export const ui = {
 
     "labpage.title": "Lab — Kaique Ronie",
     "labpage.heading": "Lab",
-    "labpage.intro": "Experimentos com WebGL e movimento. Mexa o mouse, arraste e digite.",
+    "labpage.intro": "Experimentos com WebGL e movimento. Mexa o mouse ou o dedo, arraste e digite.",
     "lab.fieldTitle": "Campo de brasa",
     "lab.fieldText": "Um fragment shader que sobrepõe ruído simplex em correntes lentas de vinho e dourado. O ponteiro esquenta o campo em volta.",
     "lab.typeTitle": "Texto em pontos",
